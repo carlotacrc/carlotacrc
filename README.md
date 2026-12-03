@@ -13,9 +13,16 @@
 ---
 
 ### Sobre mí
-- Me interesa convertir datos en decisiones: análisis, visualización y machine learning.
-- Ahora mismo estoy con mi **TFG sobre datos de la misión Gaia (ESA)**.
-- Busco **prácticas en datos e IA** a partir de febrero de 2027.
+
+Estudio 4.º de Ingeniería Informática y me estoy especializando en **datos e inteligencia artificial**. Me gusta todo el recorrido del dato: obtenerlo, limpiarlo, analizarlo y convertirlo en algo que ayude a tomar decisiones, ya sea un modelo de machine learning o una visualización clara.
+
+Mi formación combina dos mundos que en datos van de la mano:
+- **Análisis y machine learning:** modelos supervisados y no supervisados, redes neuronales, clustering y evaluación de modelos con Python, scikit-learn y Keras.
+- **Infraestructura y Big Data:** administración de sistemas Linux, contenedores con Docker y Kubernetes, procesamiento distribuido con Spark y servicios cloud de Google (BigQuery, Pub/Sub).
+
+**En qué estoy ahora**
+- 🔭 Mi **TFG**: un entorno interactivo para explorar millones de estrellas del catálogo de la misión **Gaia (ESA)**, con limpieza de datos, clustering y detección de anomalías.
+- 📚 Formación complementaria: curso de **Inteligencia Artificial y Data Science aplicadas a la empresa** (100 h).
 
 ### Tecnologías
 
